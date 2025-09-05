@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Puzzle Games - Gopiy Blog</title>
+    <meta name="description" content="Challenge your mind with free-to-play Puzzle games on Gopiy. Find brain-teasers for every skill level.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="site-logo">Gopiy Blog</a>
+            <nav class="main-navigation">
+                <a href="index.html">Home</a>
+                <a href="puzzle.html" class="active">Puzzle</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <header class="page-header">
+            <h1>Puzzle Games</h1>
+            <p class="meta">Clever challenges for a sharp mind.</p>
+        </header>
+
+        <div class="main-layout">
+            <div class="content-area">
+                <p>Puzzle games are the ultimate mental workout. The genre includes everything from traditional logic puzzles to complex physics-based challenges, all offering that satisfying "aha!" moment when you discover the solution. They are the perfect way to engage your brain.</p>
+                
+                <h2 class="section-title">Featured Guide</h2>
+                <div class="articles-grid" style="grid-template-columns: 1fr;">
+                    <article class="article-card">
+                        <h3>Solving the Unsolvable</h3>
+                        <p>Put your brain to the test with these engaging and rewarding puzzle games. Learn problem-solving techniques to crack even the toughest puzzles.</p>
+                        <a href="article-puzzle.html" class="card-link">Read Guide</a>
+                    </article>
+                </div>
+            </div>
+            <aside class="sidebar-area">
+                <div class="sidebar-widget game-suggester-widget">
+                    <h3>Feeling Lucky?</h3>
+                    <p>Tell us your mood, and we'll suggest a game genre for you!</p>
+                    <input type="text" id="mood-input" placeholder="e.g., 'adventurous', 'bored'" aria-label="Enter your mood">
+                    <button id="suggester-button" class="promo-link">Suggest a Game</button>
+                    <div id="suggestion-result" class="suggestion-result" aria-live="polite"></div>
+                </div>
+                 <div class="sidebar-widget promo-widget">
+                    <h3>Start Solving</h3>
+                    <p>Ready for a mental workout? Play the best free puzzle games on Gopiy.</p>
+                    <a href="https://gopiy.com/category/puzzle" target="_blank" class="promo-link">Play Now</a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p>&copy; 2025 Gopiy – All rights reserved</p>
+        </div>
+    </footer>
+    <script type="module" src="index.tsx"></script>
+</body>
+</html>

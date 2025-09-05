@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Board Games - Gopiy Blog</title>
+    <meta name="description" content="Enjoy timeless classics with free-to-play Board games on Gopiy. Test your strategy and outsmart your opponent.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-container">
+            <a href="index.html" class="site-logo">Gopiy Blog</a>
+            <nav class="main-navigation">
+                <a href="index.html">Home</a>
+                <a href="board.html" class="active">Board</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <header class="page-header">
+            <h1>Board Games</h1>
+            <p class="meta">Classic strategy and timeless fun, digitized.</p>
+        </header>
+
+        <div class="main-layout">
+            <div class="content-area">
+                <p>Board games offer a pure challenge of strategy, foresight, and careful planning. From ancient classics to modern masterpieces, these games provide a deeply rewarding experience for players who love to think several moves ahead of their opponent.</p>
+                
+                <h2 class="section-title">Featured Guide</h2>
+                <div class="articles-grid" style="grid-template-columns: 1fr;">
+                    <article class="article-card">
+                        <h3>Strategic Thinking</h3>
+                        <p>Explore classic and modern board games you can play for free. Learn the fundamental strategies to outwit your opponents and claim victory.</p>
+                        <a href="article-board.html" class="card-link">Read Guide</a>
+                    </article>
+                </div>
+            </div>
+            <aside class="sidebar-area">
+                <div class="sidebar-widget game-suggester-widget">
+                    <h3>Feeling Lucky?</h3>
+                    <p>Tell us your mood, and we'll suggest a game genre for you!</p>
+                    <input type="text" id="mood-input" placeholder="e.g., 'adventurous', 'bored'" aria-label="Enter your mood">
+                    <button id="suggester-button" class="promo-link">Suggest a Game</button>
+                    <div id="suggestion-result" class="suggestion-result" aria-live="polite"></div>
+                </div>
+                 <div class="sidebar-widget promo-widget">
+                    <h3>Make Your Move</h3>
+                    <p>Ready for a battle of wits? Play the best free board games on Gopiy and prove your strategic mind.</p>
+                    <a href="https://gopiy.com/category/board" target="_blank" class="promo-link">Play Now</a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <p>&copy; 2025 Gopiy – All rights reserved</p>
+        </div>
+    </footer>
+    <script type="module" src="index.tsx"></script>
+</body>
+</html>
